@@ -6,15 +6,15 @@ const musicToggle = document.getElementById('musicToggle');
 const musicLabel = document.getElementById('musicLabel');
 const yt = document.getElementById('yt');
 let playing = false;
-const videoId = 'hKgl5-lkT8U'; // Daniel Caesar & H.E.R. — official "Best Part, a Visual"
+const videoId = 'hKgl5-lkT8U'; //SOS — SZA"
 
 function playMusic() {
   // A normal-size, visible YouTube player is much more reliable than a hidden 1×1 iframe.
-  yt.innerHTML = `<div class="music-video"><div class="music-video-head"><span>NOW PLAYING · BEST PART</span><button id="closeMusic" aria-label="Close music player">×</button></div><iframe title="Daniel Caesar & H.E.R. — Best Part" src="https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
+  yt.innerHTML = `<div class="music-video"><div class="music-video-head"><span>NOW PLAYING · SOS</span><button id="closeMusic" aria-label="Close music player">×</button></div><iframe title="SOS . SZA" src="https://www.youtube-nocookie.com/embed/${GpDhsfSQVeE}?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
   playing = true;
   musicToggle.textContent = '×';
   musicToggle.setAttribute('aria-label', 'Close music player');
-  musicLabel.textContent = 'Best Part · playing';
+  musicLabel.textContent = 'SOS · playing';
   document.getElementById('closeMusic').addEventListener('click', pauseMusic);
 }
 function pauseMusic() {
@@ -22,7 +22,7 @@ function pauseMusic() {
   playing = false;
   musicToggle.textContent = '▶';
   musicToggle.setAttribute('aria-label', 'Open music player');
-  musicLabel.textContent = 'Best Part · Daniel Caesar & H.E.R.';
+  musicLabel.textContent = 'SOS · SZA';
 }
 openBtn.addEventListener('click', () => {
   intro.classList.add('hide');
