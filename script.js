@@ -10,7 +10,7 @@ const videoId = 'hKgl5-lkT8U'; //SOS — SZA"
 
 function playMusic() {
   // A normal-size, visible YouTube player is much more reliable than a hidden 1×1 iframe.
-  yt.innerHTML = `<div class="music-video"><div class="music-video-head"><span>NOW PLAYING · SOS</span><button id="closeMusic" aria-label="Close music player">×</button></div><iframe title="SOS . SZA" src="https://www.youtube-nocookie.com/embed/${GpDhsfSQVeE}?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
+  yt.innerHTML = `<div class="music-video"><div class="music-video-head"><span>NOW PLAYING · SOS</span><button id="closeMusic" aria-label="Close music player">×</button></div><iframe title="SOS . SZA" src="https://www.youtube.com/watch?v=GpDhsfSQVeE&list=RDGpDhsfSQVeE&start_radio=1" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
   playing = true;
   musicToggle.textContent = '×';
   musicToggle.setAttribute('aria-label', 'Close music player');
